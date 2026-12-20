@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191917">
+  <meta name="description" content="Кейс Даниила Димитриева о групповом чате заявки для строительного маркетплейса.">
+  <title>B2B-мессенджер — Даниил Димитриев</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="executors.css">
+  <link rel="stylesheet" href="messenger.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header frame">
+    <a class="identity" href="./" aria-label="Даниил Димитриев, главная"><span class="monogram" aria-hidden="true">ДД</span><span>Даниил<br>Димитриев</span></a>
+    <nav aria-label="Основная навигация"><a href="./#projects">Проекты</a><a href="./#experience">Опыт</a><a href="./#contact">Контакты</a></nav>
+  </header>
+  <main class="frame case-main" id="main">
+    <a class="back-link" href="./#projects">← Все проекты</a>
+    <section class="case-hero" aria-labelledby="case-title">
+      <div>
+        <p class="case-kicker">Строительный маркетплейс · продукт до MVP</p>
+        <h1 id="case-title">B2B<span>–</span>мессенджер</h1>
+        <p class="case-lead">У заказчика несколько проектов, а у каждого проекта свой чат. Как вернуться к разговору о сроках и понять, какая компания ответила?</p>
+        <p class="case-role">Даниил Димитриев · продуктовый дизайнер</p>
+      </div>
+      <figure class="inbox"><img src="assets/chat-list.png" alt="Список чатов по заявкам с названиями работ и последними сообщениями"></figure>
+    </section>
+    <nav class="case-nav" aria-label="Разделы кейса">
+      <a href="#brief"><span>01</span> Задача</a>
+      <a href="#choice"><span>02</span> Выбор формата</a>
+      <a href="#design"><span>03</span> Интерфейс</a>
+      <a href="#mobile"><span>04</span> На телефоне</a>
+    </nav>
+    <section class="case-stage" id="brief">
+      <p class="case-kicker">01 / Задача</p>
+      <div class="case-intro">
+        <h2>Одна заявка, один общий чат</h2>
+        <div><p>Заказчик и приглашённые исполнители обсуждают работы внутри площадки. Участники пишут от лица компаний, их личные имена скрыты.</p>
+        <p>В разговоре с аналитиком и фронтенд-разработчиком мы обсуждали, зачем люди будут возвращаться в чат. Иногда достаточно сверить одну цифру или вспомнить, на какой срок договорились.</p></div>
+      </div>
+      <figure class="network">
+        <div class="people"><span>Заказчик</span><span>Исполнитель А</span><span>Исполнитель Б</span></div>
+        <strong>Чат заявки № 303566</strong>
+        <figcaption>Натяжные потолки · один разговор для всех участников</figcaption>
+      </figure>
+    </section>
+    <section class="case-stage" id="choice">
+      <p class="case-kicker">02 / Выбор формата</p>
+      <h2>Что будет, если сменить проект?</h2>
+      <p class="case-text">Я предложил оставить список диалогов слева, а переписку открыть справа. Например, если заказчик обсуждает потолки на двух объектах, он сможет перейти к соседней заявке, пока первая переписка ещё перед глазами.</p>
+      <div class="paths">
+        <article><b>Мой вариант · две колонки</b><ol><li>Читаю чат А</li><li>Выбираю Б в списке слева</li><li>Читаю чат Б</li></ol></article>
+        <article><b>Выбор команды · одно окно</b><ol><li>Читаю чат А</li><li>Возвращаюсь к списку</li><li>Выбираю Б</li><li>Читаю чат Б</li></ol></article>
+      </div>
+      <div class="case-intro trade"><h3>Почему выбрали компактное окно</h3>
+        <div><p>Я также предлагал сделать окно перемещаемым, чтобы пользователь мог сдвинуть его в сторону и свериться с заявкой.</p>
+        <p>По оценке фронтенд-разработчика, компактный вариант требовал меньше ресурсов. Менеджер и аналитик поддержали его. Я взял за основу черновик команды и доработал навигацию внутри окна.</p></div>
+      </div>
+    </section>
+    <section class="case-stage" id="design">
+      <p class="case-kicker">03 / Интерфейс</p>
+      <h2>Как вернуться к договорённостям</h2>
+      <article class="feature">
+        <div><h3>Открыть чат с любой страницы</h3><p>Я выбрал знакомое место для входа в чат — правый нижний угол экрана. Красная кнопка остаётся на месте при прокрутке. Цвет помогает заметить её, а иконка подсказывает, что внутри переписка.</p></div>
+        <figure class="entry"><svg viewBox="0 0 360 172" role="img" aria-label="Схема закрепления кнопки в правом нижнем углу экрана">
+          <rect x="61" y="12" width="238" height="148" rx="8" fill="#262438" stroke="#afa2da"/>
+          <path d="M92 44V129m-6-78 6-7 6 7m-12 71 6 7 6-7" stroke="#bdb2df" fill="none" stroke-width="2"/>
+          <g fill="#e1dcf8" font-size="12"><text x="106" y="91">Прокрутка</text><text x="154" y="141">Вход в чат</text></g>
+          <path d="M226 137h29" stroke="#e1dcf8" stroke-dasharray="3 3"/>
+          <circle cx="274" cy="137" r="18" fill="#ff685b" opacity=".22"/><circle cx="274" cy="137" r="9" fill="#ff685b"/>
+        </svg><figcaption>Схема расположения кнопки</figcaption></figure>
+      </article>
+      <article class="feature">
+        <div><h3>Найти нужную заявку</h3><p>В окне три вкладки. «Мои заявки» и «Мои отклики на заявки» разделяют переписку по роли пользователя. Обращения в поддержку идут отдельно.</p><p>Если названия работ похожи, можно сверить номер заявки и прочитать последнее сообщение прямо в списке.</p></div>
+        <img src="assets/chat-rows.png" alt="Три строки списка с номерами, темами и счётчиками непрочитанных сообщений">
+      </article>
+      <article class="feature">
+        <div><h3>Понять, кто ответил</h3><p>В одном чате могут писать несколько исполнителей. Над каждым сообщением видно название компании. Так понятно, кто уточняет сроки, а кто спрашивает о материалах.</p></div>
+        <img src="assets/chat-reply.png" alt="Две компании задают вопросы по одной заявке">
+      </article>
+      <article class="feature">
+        <div><h3>Увидеть, что изменилось</h3><p>При наведении на сообщение появляются действия. Если автор поправил текст, рядом со временем остаётся отметка «Изменено».</p></div>
+        <img src="assets/chat-states.png" alt="Обычное сообщение, наведение и отметка после редактирования">
+      </article>
+    </section>
+    <section class="case-stage" id="mobile">
+      <p class="case-kicker">04 / На телефоне</p>
+      <h2>От списка к переписке</h2>
+      <p class="case-text">Внутри диалога номер и тема заявки остаются в заголовке. Стрелка слева возвращает к списку проектов.</p>
+      <figure class="phones"><img src="assets/chat-phone.png" alt="Список проектов на телефоне"><span aria-hidden="true">→</span><img src="assets/chat-thread.png" alt="Чат по заявке № 303566 на телефоне"></figure>
+      <div class="case-intro trade"><h3>Что осталось проверить</h3><p>Компактное окно экономит место, но при смене проекта нужно вернуться к списку. Я бы попросил человека найти сроки по двум похожим заявкам и посмотрел, путает ли он проекты и сколько времени уходит на поиск второй договорённости.</p></div>
+    </section>
+    <div class="case-end"><a class="button" href="./#projects">Все проекты ↗</a><a href="https://www.behance.net/gallery/257885743/messendzher-B2B">Публикация на Behance ↗</a></div>
+  </main>
+  <footer class="frame"><span>Даниил Димитриев</span><a href="#main">Наверх ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+.case-hero h1 {font-size:min(5.15vw,66px)}
+.kp-hero,.route,.study {background-image:radial-gradient(#ffffff20 1px, transparent 1px);background-size:18px 18px;border-radius:14px}
+.kp-hero {background-color:#78523f;aspect-ratio:1.13;overflow:hidden;padding:7% 9% 0}
+.kp-hero img {border-radius:8px;transform:rotate(-4deg) translateY(1%);box-shadow:10px 12px #35211870}
+.route,.study {display:grid;align-items:center;margin:32px 0 0;padding:clamp(16px,3vw,40px);background-color:#24241f;border:1px solid var(--line);gap:44px}
+.route {grid-template-columns:repeat(3,1fr);list-style:none;align-items:stretch}
+.route li,.notes p {line-height:1.5;color:var(--muted);font-size:clamp(14px,1.3vw,17px)}
+.route li {position:relative;background:#30302b;border-radius:10px;padding:20px}
+.route li+li:before {content:'→';position:absolute;top:50%;left:-22px;transform:translate(-50%,-50%);font-size:26px}
+.route b,.notes b {color:#c6e399;font-size:13px}
+.route li:nth-child(2) b,.notes div+div b {color:var(--accent)}
+.route strong,.notes h3 {display:block;color:var(--ink);font-size:clamp(18px,1.8vw,25px);margin:10px 0;letter-spacing:-.035em;line-height:1.16}
+.study {grid-template-columns:1.2fr 1fr}
+.boundary,.detail {overflow:hidden;aspect-ratio:331/203;background:white;border-radius:8px}
+.boundary img {transform:translateY(-13.5%)}
+.notes div+div {margin-top:22px;border-top:1px solid var(--line);padding-top:22px}
+.case-text strong {color:var(--ink)}
+.detail img {border-radius:0}
+.date img {transform:translateY(-18.45%)}
+.units img {transform:translateY(-32.8%)}
+.layouts {display:grid;grid-template-columns:1.7fr 1fr;gap:4%;max-width:980px;margin:auto}
+.layouts img {margin-top:14px;border-radius:8px}
+.layouts a:hover {color:var(--accent)}
+@media(max-width:850px){
+.route,.study {grid-template-columns:1fr}
+.route li+li:before {content:'↓';top:-22px;left:50%}
+.study {gap:22px}
+}
+@media(max-width:760px){
+.case-hero {grid-template-columns:1fr}
+.case-hero h1 {font-size:10vw}
+.layouts {grid-template-columns:1fr;gap:28px}
+.layouts a:last-child {width:min(390px,100%);justify-self:center}
+}

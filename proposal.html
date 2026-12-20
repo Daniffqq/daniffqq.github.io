@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191917">
+  <meta name="description" content="Кейс Даниила Димитриева о форме коммерческого предложения для строительного маркетплейса.">
+  <title>Форма коммерческого предложения — Даниил Димитриев</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="executors.css">
+  <link rel="stylesheet" href="proposal.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header frame">
+    <a class="identity" href="./" aria-label="Даниил Димитриев, главная"><span class="monogram" aria-hidden="true">ДД</span><span>Даниил<br>Димитриев</span></a>
+    <nav aria-label="Основная навигация"><a href="./#projects">Проекты</a><a href="./#experience">Опыт</a><a href="./#contact">Контакты</a></nav>
+  </header>
+  <main class="frame case-main" id="main">
+    <a class="back-link" href="./#projects">← Все проекты</a>
+    <section class="case-hero" aria-labelledby="case-title">
+      <div>
+        <p class="case-kicker">Строительный маркетплейс · продукт до MVP</p>
+        <h1 id="case-title">Форма коммерческого предложения<span>.</span></h1>
+        <p class="case-lead">Заказчик уже указал, что и где нужно сделать. Как показать исполнителю эти данные и дать понять, где начинается его часть формы?</p>
+        <p class="case-role">Даниил Димитриев · продуктовый дизайнер</p>
+      </div>
+      <figure class="kp-hero"><img src="assets/kp.png" alt="Начало формы КП с данными о поклейке обоев и полями для сроков"></figure>
+    </section>
+    <nav class="case-nav" aria-label="Этапы работы">
+      <a href="#brief"><span>01</span> Задача</a>
+      <a href="#decision"><span>02</span> Решение</a>
+      <a href="#team"><span>03</span> Работа с командой</a>
+      <a href="#layouts"><span>04</span> Макеты</a>
+    </nav>
+    <section class="case-stage" id="brief">
+      <p class="case-kicker">01 / Задача</p>
+      <div class="case-intro">
+        <h2>Как исполнитель отвечает на заявку</h2>
+        <div><p>На площадке уже была форма заявки. По ТЗ я взял её за основу и заменил часть блоков, чтобы исполнитель мог предложить свои условия в том же формате.</p>
+        <p>Я разобрал, откуда берутся данные в каждом блоке. Например, адрес работ уже есть в заявке, а стоимость и сроки указывает исполнитель.</p></div>
+      </div>
+      <ol class="route">
+        <li><b>01 / Заказчик</b><strong>Создаёт заявку</strong>Указывает услугу, объект и адрес работ.</li>
+        <li><b>02 / Исполнитель</b><strong>Готовит предложение</strong>Проверяет детали заявки, указывает сроки и цену.</li>
+        <li><b>03 / Заказчик</b><strong>Получает ответ</strong>Видит, на каких условиях исполнитель готов взяться за работу.</li>
+      </ol>
+    </section>
+    <section class="case-stage" id="decision">
+      <p class="case-kicker">02 / Решение</p>
+      <h2>Где начинать ввод?</h2>
+      <p class="case-text">В ТЗ было указано, какие данные переносить из заявки. Как их показать, оставалось решить. Я подумал, что поле с уже заполненным адресом может выглядеть доступным для редактирования. Человек нажмёт на него и не поймёт, почему ничего не происходит.</p>
+      <div class="study">
+        <figure class="boundary"><img src="assets/kp.png" alt="Адрес работ показан текстом. Под ним начинается поле «Сроки выполнения работ»"></figure>
+        <div class="notes">
+          <div><b>01 / Прочитать</b><h3>Данные из заявки</h3><p>Я предложил поставить над значением небольшую подпись. Адрес остаётся на виду. Его можно сверить с заявкой, и он выглядит как обычный текст.</p></div>
+          <div><b>02 / Заполнить</b><h3>Условия исполнителя</h3><p>Сразу под адресом начинается ввод сроков. Здесь появляются рамки полей, подсказки и кнопка выбора даты.</p></div>
+        </div>
+      </div>
+      <p class="case-text"><strong>Как бы я проверил решение.</strong> Дал бы исполнителю заявку и попросил подготовить ответ. Посмотрел бы, где он начнёт ввод и попытается ли изменить данные заказчика.</p>
+    </section>
+    <section class="case-stage" id="team">
+      <p class="case-kicker">03 / Работа с командой</p>
+      <div class="case-intro"><h2>Что менялось по ходу работы</h2><div>
+        <p>Пока я собирал форму, бизнес-логика несколько раз менялась. Я обсуждал правки с аналитиком, уточнял требования к блокам и обновлял макеты.</p>
+        <p>Позже дизайн-лид подготовил гайдлайны. Я вернулся к форме, заменил часть элементов и добавил недостающие по новым правилам.</p>
+      </div></div>
+      <h3 class="case-subtitle">Состояния элементов</h3>
+      <div class="grid-study">
+        <figure><div class="detail date"><img src="assets/kp-active.png" alt="Открытый календарь даты исполнения"></div><figcaption>Выбор даты исполнения</figcaption></figure>
+        <figure><div class="detail units"><img src="assets/kp-active.png" alt="Ввод количества и список единиц измерения"></div><figcaption>Количество и единица измерения</figcaption></figure>
+      </div>
+    </section>
+    <section class="case-stage" id="layouts">
+      <p class="case-kicker">04 / Макеты</p>
+      <h2>Форма на компьютере и телефоне</h2>
+      <p class="case-text">На телефоне поля остаются в одну колонку. В конце формы кнопка «Сохранить черновик» переходит под отправку КП. Нажмите на макет, чтобы открыть его целиком.</p>
+      <div class="layouts">
+        <a href="assets/kp.png" target="_blank" rel="noopener">Компьютер · от 768 px ↗<img src="assets/kp.png" alt="Форма на широком экране"></a>
+        <a href="assets/kp-mobile.png" target="_blank" rel="noopener">Телефон · 390 px ↗<img src="assets/kp-mobile.png" alt="Мобильная форма коммерческого предложения"></a>
+      </div>
+    </section>
+    <div class="case-end"><a class="button" href="./#projects">Все проекты ↗</a><a href="executors.html">Поиск исполнителей ↗</a></div>
+  </main>
+  <footer class="frame"><span>Даниил Димитриев</span><a href="#main">Наверх ↑</a></footer>
+</body>
+</html>
+
